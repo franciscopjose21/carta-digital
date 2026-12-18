@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deluxe · Carta Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">Restaurante <span>Deluxe</span></div>
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <h1>Carta <span>digital</span></h1>
+      <p>Explora, filtra y arma tu pedido favorito.</p>
+    </section>
+
+    <div class="container">
+      <div class="filters" id="filterContainer">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="entrada">Entradas</button>
+        <button class="filter-btn" data-filter="fuerte">Platos fuertes</button>
+        <button class="filter-btn" data-filter="postre">Postres</button>
+        <button class="filter-btn" data-filter="bebida">Bebidas</button>
+        <button class="filter-btn" data-filter="rapida">Comida rápida</button>
+      </div>
+    </div>
+
+    <section class="container" style="padding-bottom: 20px;">
+      <div class="carta-grid" id="cartaGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="logo-footer">Restaurante <span>Deluxe</span></div>
+      <div class="footer-info">
+        <span>📞 +57 312 345 6789</span>
+        <span>📍 Bogotá, Colombia</span>
+        <a href="#">📧 contacto@deluxe.co</a>
+      </div>
+      <div class="footer-bottom">© 2026 Deluxe · Carta digital interactiva</div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>🛒 Pedido</h2>
+        <button class="cart-close" id="closeCartBtn">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty">Aún no has agregado nada.</div>
+      </div>
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotalPrice">$0 COP</span>
+      </div>
+      <button class="btn-checkout" id="checkoutBtn">Confirmar pedido</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
